@@ -1,0 +1,43 @@
+@import "tailwindcss";
+
+@layer components {
+  .animation-component {
+    @apply transition-all duration-150 ease-in-out;
+  }
+
+  .first-col-card {
+    @apply flex items-center justify-center flex-col rounded-md gap-5 py-10;
+  }
+
+  @layer utilities {
+    .instagram-top-border {
+      position: relative;
+      border-top: none;
+    }
+
+    .instagram-top-border::before {
+      content: "";
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 100%;
+      height: 5px;
+      background: var(--gradient-instagram);
+      border-top-left-radius: 2rem;
+      border-top-right-radius: 2rem;
+    }
+
+    .attribution {
+      margin-top: 10px;
+      font-size: 1rem;
+      text-align: center;
+      color: white;
+      text-shadow: 2px 3px 10px black;
+      font-weight: 600;
+    }
+
+    .attribution a {
+      color: hsl(228, 45%, 44%);
+    }
+  }
+}

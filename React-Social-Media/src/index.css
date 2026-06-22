@@ -1,0 +1,91 @@
+@import "tailwindcss";
+
+@import "@fontsource/inter/400.css";
+@import "@fontsource/inter/700.css";
+
+@layer utilities {
+  .font-light {
+    font-family: "Inter";
+    font-weight: 300;
+  }
+
+  .font-bold {
+    font-family: "Inter";
+    font-weight: 700;
+  }
+}
+
+:root {
+  /* Instagram Gradient */
+  --gradient-instagram: linear-gradient(
+    90deg,
+    hsl(37, 97%, 70%),
+    hsl(5, 77%, 71%),
+    hsl(329, 70%, 58%)
+  );
+  /* Dark Theme Toggle */
+  --gradient-toggle-dark: linear-gradient(
+    90deg,
+    hsl(210, 79%, 56%),
+    hsl(146, 68%, 55%)
+  );
+}
+
+@theme {
+  /* Status Colors */
+  --color-green-500: hsl(163, 72%, 41%);
+  --color-red-500: hsl(356, 69%, 56%);
+
+  /* Social Media Colors */
+  --color-facebook: hsl(208, 92%, 53%);
+  --color-twitter: hsl(203, 89%, 53%);
+  --color-youtube: hsl(348, 97%, 39%);
+
+  /* ================= TOGGLE ================= */
+
+  /* Light Theme Toggle */
+  --color-toggle-light: hsl(230, 22%, 74%);
+
+  /* ================= DARK THEME ================= */
+
+  /* Backgrounds */
+  --bg-dark-main: hsl(230, 17%, 14%);
+  --bg-dark-top-pattern: hsl(232, 19%, 15%);
+  --bg-dark-card: hsl(228, 28%, 20%);
+
+  /* Text */
+  --text-dark-primary: hsl(0, 100%, 100%);
+  --text-dark-secondary: hsl(230, 22%, 74%);
+
+  /* Hover Cards */
+  --color-bg-hover: hsla(230, 22%, 74%, 0.4);
+  --color-bg-hover-dark: hsla(230, 22%, 74%, 0.3);
+  /* ================= LIGHT THEME ================= */ /* Backgrounds */
+  --bg-light-main: hsl(0, 100%, 100%);
+  --bg-light-top-pattern: hsl(225, 100%, 98%);
+  --bg-light-card: hsl(227, 47%, 96%);
+
+  /* Text */
+  --text-light-primary: hsl(230, 17%, 14%);
+  --text-light-secondary: hsl(228, 12%, 44%);
+
+  /* BODY TEXT */
+  --text-sm: clamp(0.875rem, 0.2vw + 0.8rem, 0.95rem);
+  --text-base: clamp(1rem, 0.3vw + 0.9rem, 1.125rem);
+  --text-lg: clamp(1.125rem, 0.5vw + 1rem, 1.25rem);
+
+  /* SUB HEADINGS */
+  --text-xl: clamp(1.25rem, 0.9vw + 1rem, 1.75rem);
+  --text-2xl: clamp(1.5rem, 1.4vw + 1rem, 2.25rem);
+  --text-3xl: clamp(2rem, 2.2vw + 1rem, 3rem);
+
+  /* HEADINGS */
+  --text-4xl: clamp(2.5rem, 3vw + 1rem, 4rem);
+  --text-5xl: clamp(3rem, 4vw + 1rem, 5rem);
+  --text-6xl: clamp(3.5rem, 5vw + 1rem, 6rem);
+
+  /* HERO / DISPLAY */
+  --text-7xl: clamp(4rem, 6vw + 1rem, 7rem);
+  --text-8xl: clamp(4.5rem, 7.5vw + 1rem, 8.5rem);
+  --text-9xl: clamp(5rem, 9vw + 1rem, 10rem);
+}
